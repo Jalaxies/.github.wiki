@@ -1,0 +1,1 @@
+Welcome to the Jalaxies design document, here we detail the design decisions within Jalaxies.
